@@ -1,2 +1,2 @@
 # renovate: datasource=github-releases depName=gitlab-cli packageName=python-gitlab/python-gitlab
-9.0.0
+9.0.1
